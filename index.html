@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Grand Taste | Premium Dining & Online Ordering</title>
+    <meta name="description" content="Experience the finest Fast Food, Chinese, and Desi cuisines at The Grand Taste. Order online for a premium culinary journey.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar glass animate-fade-down">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">G</span>RAND <span class="logo-accent">T</span>ASTE
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="cart-btn" class="cart-trigger">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </button>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <span class="hero-tag animate-fade-up">Exquisite Culinary Art</span>
+            <h1 class="animate-fade-up">A Symphony of <span class="primary-text">Flavors</span></h1>
+            <p class="animate-fade-up">From sizzing Desi Karahis to gourmet Burgers and authentic Chinese delicasies - we bring the world to your table.</p>
+            <div class="hero-btns animate-fade-up">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Our Specialties</span>
+                <h2>Taste the Extraordinary</h2>
+            </div>
+            
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="all">All Dishes</button>
+                <button class="tab-btn" data-category="fast-food">Fast Food</button>
+                <button class="tab-btn" data-category="chinese">Chinese</button>
+                <button class="tab-btn" data-category="desi">Pakistani Desi</button>
+            </div>
+
+            <div id="menu-grid" class="menu-grid">
+                <!-- Food Items will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container grid-2">
+            <div class="about-image animate-scale">
+                <img src="assets/images/hero.png" alt="Restaurant Interior" class="img-fluid rounded-lg shadow-lg">
+            </div>
+            <div class="about-content">
+                <span class="subtitle">Since 1995</span>
+                <h2>The Art of Fine Dining</h2>
+                <p>We believe that food is not just about sustenance; it's an experience. Our chefs meticulously blend traditional recipes with modern techniques to create dishes that tell a story.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> Fresh Local Ingredients</li>
+                    <li><i class="fa-solid fa-check"></i> Award Winning Chefs</li>
+                    <li><i class="fa-solid fa-check"></i> Elegant Fine Dining Atmosphere</li>
+                </ul>
+                <button class="btn btn-primary">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar glass">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button id="close-cart" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items injected by JS -->
+            <div class="empty-cart-msg">Your bag is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <button class="btn btn-primary btn-block">Checkout Now</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">GT</a>
+                <p>Bringing premium flavors to your doorstep. The ultimate destination for food lovers.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Visit Us</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Gourmet St, Foodie City</p>
+                <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Grand Taste. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
